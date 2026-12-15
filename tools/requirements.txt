@@ -1,0 +1,5 @@
+pillow>=10.0.0
+# Optional — for clean automatic background removal:
+# rembg>=2.0.50
+# Optional — for AI restyling (--ai) into unified matte-white studio style:
+# google-genai>=1.0.0
